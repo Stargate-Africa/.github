@@ -3,13 +3,7 @@
 </div>
 
 <div align="center">
-
-# Stargate Africa
-
-**AI by Africans, for Africans.**
-
 [Website](https://stargateafrica.org/) · [Partner with us](https://stargateafrica.org/contact)
-
 </div>
 
 ---
