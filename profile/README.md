@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://huggingface.co/StargateAfrica/Fluister-1.55B/resolve/main/assets/header.png" width="100%">
+</div>
+
+<div align="center">
 
 # Stargate Africa
 
